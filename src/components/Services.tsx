@@ -12,10 +12,10 @@ import { Button } from "@/components/ui/button"
 import { 
   Camera, 
   Aperture, 
-  Shutter, 
   Compass, 
   Layers, 
-  Brush
+  Brush,
+  ArrowRight
 } from "lucide-react"
 
 export default function PhotographyMasterclassServices() {
@@ -66,7 +66,7 @@ export default function PhotographyMasterclassServices() {
       id: "gear-and-equipment",
       title: "Gear and Equipment",
       description: "Learn how to choose the right camera, lenses, and accessories to elevate your photography.",
-      icon: Shutter,
+      icon: Aperture,
       features: ["Camera Selection", "Lens Recommendations", "Accessory Guide"],
       link: "/services/gear-and-equipment"
     }

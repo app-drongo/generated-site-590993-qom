@@ -11,7 +11,6 @@ import { Badge } from "@/components/ui/badge"
 import { 
   Camera, 
   Aperture, 
-  Shutter, 
   Compass, 
   Layers, 
   Brush,
@@ -25,7 +24,7 @@ export default function Features() {
     {
       icon: Camera,
       title: "Master Camera Settings",
-      description: "Understand aperture, shutter speed, ISO, and more to take stunning photos."
+      description: "Understand aperture, Aperture speed, ISO, and more to take stunning photos."
     },
     {
       icon: Aperture,
@@ -33,7 +32,7 @@ export default function Features() {
       description: "Learn how to use aperture to create beautiful blurred backgrounds."
     },
     {
-      icon: Shutter,
+      icon: Aperture,
       title: "Freeze or Blur Motion",
       description: "Capture sharp, crisp action shots or create artistic motion blur."
     },

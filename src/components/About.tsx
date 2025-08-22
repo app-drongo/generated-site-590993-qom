@@ -12,7 +12,6 @@ import { Button } from "@/components/ui/button"
 import {
   Camera,
   Aperture,
-  Shutter,
   Compass,
   Award,
   Users,
@@ -28,7 +27,7 @@ export default function About() {
     {
       icon: Camera,
       title: "Mastering the Fundamentals",
-      description: "Dive deep into the core principles of photography, from aperture and shutter speed to composition and lighting."
+      description: "Dive deep into the core principles of photography, from aperture and Aperture speed to composition and lighting."
     },
     {
       icon: Aperture,
@@ -36,7 +35,7 @@ export default function About() {
       description: "Unlock your artistic vision and learn techniques to capture stunning, one-of-a-kind images."
     },
     {
-      icon: Shutter,
+      icon: Aperture,
       title: "Capturing Moments",
       description: "Develop the skills to freeze time and immortalize the world around you in breathtaking detail."
     },
